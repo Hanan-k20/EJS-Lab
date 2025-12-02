@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  <h1>Full Menu</h1>
+
+  <h2>mains</h2>
+  <% menu.forEach((item) => { %>
+<% if (item.category==='mains') { %>
+ <p>name:<%= item.name %></p> 
+  <p>price:<%= item.price %></p> 
+  <p>rating:<%= item.rating %></p> 
+  <p>details:<%= item.details %></p> 
+<% } %>
+<% }) %>
+
+<h2>sides</h2>
+  <% menu.forEach((item) => { %>
+<% if (item.category==='sides') { %>
+ <p>name:<%= item.name %></p> 
+  <p>price:<%= item.price %></p> 
+  <p>rating:<%= item.rating %></p> 
+  <p>details:<%= item.details %></p> 
+<% } %>
+<% }) %>
+
+<h2>desserts</h2>
+  <% menu.forEach((item) => { %>
+<% if (item.category==='desserts') { %>
+ <p>name:<%= item.name %></p> 
+  <p>price:<%= item.price %></p> 
+  <p>rating:<%= item.rating %></p> 
+  <p>details:<%= item.details %></p> 
+<% } %>
+<% }) %>
+
+  
+</body>
+</html>
